@@ -1,74 +1,85 @@
-<h1 align="center">Tushar Choudhary</h1>
-
 <p align="center">
-  <b>Software Engineer</b><br>
-  Backend systems &middot; Native Windows &amp; Android apps &middot; On-device AI &middot; Network security
+  <img src="assets/hero.svg" width="100%" alt="Tushar Choudhary, Software Engineer, open to work. I build backend systems, native Windows and Android apps, on-device AI and secure peer-to-peer networks. 6 apps on the Microsoft Store, 1 published patent, 16 upstream PRs merged and 1,430 contributions in 2026."/>
 </p>
 
 <p align="center">
-  <a href="https://tushar-choudhary.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/tushar337/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:tushar123913@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://tushar-choudhary.vercel.app/tushar.pdf"><img src="https://img.shields.io/badge/Resume-PDF-555555?style=flat-square" alt="Resume"/></a>
-  <a href="https://github.com/search?q=author%3ATUSHAR91316+is%3Apr+is%3Amerged+-user%3ATUSHAR91316&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3ATUSHAR91316%20is%3Apr%20is%3Amerged%20-user%3ATUSHAR91316&label=merged%20OSS%20PRs&style=flat-square&color=2EA043" alt="Merged open-source PRs"/></a>
+  <a href="https://tushar-choudhary.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://tushar-choudhary.vercel.app/tushar.pdf"><img src="https://img.shields.io/badge/Resume-PDF-A371F7?style=for-the-badge&labelColor=0D1117&logo=readdotcv&logoColor=white" alt="Resume (PDF)"/></a>
+  <a href="https://www.linkedin.com/in/tushar337/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:tushar123913@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/search?q=author%3ATUSHAR91316+is%3Apr+is%3Amerged+-user%3ATUSHAR91316&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3ATUSHAR91316%20is%3Apr%20is%3Amerged%20-user%3ATUSHAR91316&label=merged%20OSS%20PRs&style=for-the-badge&color=2EA043&labelColor=0D1117&logo=github" alt="Merged open-source PRs"/></a>
 </p>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-## About
+## At a Glance
 
 I build software that ships: native desktop and mobile apps on the Microsoft Store and F-Droid, the FastAPI backends behind them, and systems projects in distributed storage and private networking.
 
-- **6 apps** published on the Microsoft Store; Void Player is also distributed on F-Droid.
-- **Co-inventor** of a published Indian patent: *FarmCast*, an ML platform for crop-yield forecasting (App. No. 202641044810, June 2026).
-- **Open-source contributor** to SmartTube, ReVanced Manager, F-Droid and G-Helper.
-- **Certified** Fortinet Associate in Cybersecurity and OCI Foundations Associate.
+<table>
+  <tr>
+    <td width="170"><b>Looking for</b></td>
+    <td>Full-time software engineering roles and contract work</td>
+  </tr>
+  <tr>
+    <td><b>Strengths</b></td>
+    <td>Backend APIs (FastAPI, PostgreSQL, Docker) · Native Windows &amp; Android apps · On-device AI and LLM agents · Networking &amp; security</td>
+  </tr>
+  <tr>
+    <td><b>Shipped</b></td>
+    <td><b>6 apps</b> on the <a href="https://apps.microsoft.com/search/publisher?name=Byte-Labs">Microsoft Store</a> as Byte-Labs; Void Player is also on <a href="https://f-droid.org/en/packages/com.tushar.voidplayer/">F-Droid</a></td>
+  </tr>
+  <tr>
+    <td><b>Patent</b></td>
+    <td>Co-inventor of <i>FarmCast</i>, an ML platform for crop-yield forecasting (Indian patent App. No. 202641044810, June 2026)</td>
+  </tr>
+  <tr>
+    <td><b>Open source</b></td>
+    <td>Merged contributions to SmartTube, ReVanced Manager, BrowSpark, F-Droid and G-Helper</td>
+  </tr>
+  <tr>
+    <td><b>Certifications</b></td>
+    <td>Fortinet Certified Associate in Cybersecurity · OCI Foundations Associate</td>
+  </tr>
+</table>
 
 ## Published Apps
 
-Independently built and published on the Microsoft Store under my publisher name, [Byte-Labs](https://apps.microsoft.com/search/publisher?name=Byte-Labs).
+Independently designed, built and published on the Microsoft Store under my publisher name, [Byte-Labs](https://apps.microsoft.com/search/publisher?name=Byte-Labs).
 
-| App | Category | Description | Available on |
-| :--- | :--- | :--- | :--- |
-| **Void Player** | Music | High-fidelity local music player with lossless FLAC/WAV support, gapless playback and a minimal memory footprint. | [Microsoft Store](https://apps.microsoft.com/detail/9PCPXRSJ02RS) · [F-Droid](https://f-droid.org/en/packages/com.tushar.voidplayer/) · [Source](https://github.com/TUSHAR91316/Void-Player) |
-| **OmniDesk** | Productivity | A dynamic-island HUD for Windows 11: media controls plus live CPU, RAM and battery telemetry. | [Microsoft Store](https://apps.microsoft.com/detail/9NC8XQ3TXFQ6) |
-| **Chrono-Desk** | Productivity | Private, on-device activity recorder that reconstructs past work sessions from natural-language queries. | [Microsoft Store](https://apps.microsoft.com/detail/9NXG9KWKX43P) |
-| **NetLens** | Developer tools | Real-time Windows network monitor with a connection inspector, latency analyzer and alert engine. | [Microsoft Store](https://apps.microsoft.com/detail/9PP6GG75XTWW) |
-| **File Pilot** | Utilities | Visual disk analyzer with safe junk cleanup and automated file triage. | [Microsoft Store](https://apps.microsoft.com/detail/9NP2LGW7KWLV) |
-| **HexaWord** | Game | A daily honeycomb word puzzle: find words and discover pangrams. | [Microsoft Store](https://apps.microsoft.com/search/publisher?name=Byte-Labs) |
+<p align="center">
+  <a href="https://apps.microsoft.com/detail/9PCPXRSJ02RS"><img src="assets/apps/void-player.svg" width="49%" alt="Void Player: high-fidelity local music player with lossless FLAC/WAV, gapless playback and a tiny memory footprint. On the Microsoft Store and F-Droid; open source."/></a>
+  <a href="https://apps.microsoft.com/detail/9NC8XQ3TXFQ6"><img src="assets/apps/omnidesk.svg" width="49%" alt="OmniDesk: a dynamic-island HUD for Windows 11 with media controls and live CPU, RAM and battery telemetry."/></a>
+  <a href="https://apps.microsoft.com/detail/9NXG9KWKX43P"><img src="assets/apps/chrono-desk.svg" width="49%" alt="Chrono-Desk: private, on-device activity recorder that rebuilds past work sessions from natural-language queries."/></a>
+  <a href="https://apps.microsoft.com/detail/9PP6GG75XTWW"><img src="assets/apps/netlens.svg" width="49%" alt="NetLens: real-time Windows network monitor with a connection inspector, latency analyzer and alert engine."/></a>
+  <a href="https://apps.microsoft.com/detail/9NP2LGW7KWLV"><img src="assets/apps/file-pilot.svg" width="49%" alt="File Pilot: visual disk analyzer with safe junk cleanup and automated file triage."/></a>
+  <a href="https://apps.microsoft.com/search/publisher?name=Byte-Labs"><img src="assets/apps/hexaword.svg" width="49%" alt="HexaWord: a daily honeycomb word puzzle. Find the words and discover the pangrams."/></a>
+</p>
+
+<p align="center"><sub>Void Player is also on <a href="https://f-droid.org/en/packages/com.tushar.voidplayer/">F-Droid</a> · <a href="https://github.com/TUSHAR91316/Void-Player">source code</a></sub></p>
 
 ## Open-Source Contributions
 
-| Project | Contribution |
+| Project | What I contributed |
 | :--- | :--- |
-| [SmartTube](https://github.com/yuliskov/SmartTube/pulls?q=is%3Apr+author%3ATUSHAR91316) | Merged fixes for auto-frame-rate display-mode handling, new playback-speed presets and backup restore. Open PRs for 5.1/7.1 surround detection and hardware-codec detection. |
-| [ReVanced Manager](https://github.com/ReVanced/revanced-manager/pulls?q=is%3Apr+author%3ATUSHAR91316) | Merged Android TV support: Leanback launcher and banner integration, plus x86 emulator fixes. |
-| [fdroiddata](https://gitlab.com/fdroid/fdroiddata) | Reproducible-build recipes and package metadata for F-Droid distribution. |
-| [G-Helper](https://github.com/seerge/g-helper/pulls?q=is%3Apr+author%3ATUSHAR91316) | Automatic performance-profile switching and GPU sensor caching for ASUS laptops. |
-| [BrowSpark](https://github.com/outofmemry/browspark/pulls?q=is%3Apr+author%3ATUSHAR91316) | Merged DevTools page-health audit and memory and caching fixes for an AI-agent browser MCP server. |
+| [**SmartTube**](https://github.com/yuliskov/SmartTube/pulls?q=is%3Apr+author%3ATUSHAR91316) | Merged fixes for auto-frame-rate display-mode handling, new playback-speed presets and backup restore. Open PRs for 5.1/7.1 surround detection and hardware-codec detection. |
+| [**ReVanced Manager**](https://github.com/ReVanced/revanced-manager/pulls?q=is%3Apr+author%3ATUSHAR91316) | Merged Android TV support: Leanback launcher and banner integration, plus x86 emulator fixes. |
+| [**BrowSpark**](https://github.com/outofmemry/browspark/pulls?q=is%3Apr+author%3ATUSHAR91316) | Merged DevTools page-health audit and memory and caching fixes for an AI-agent browser MCP server. |
+| [**fdroiddata**](https://gitlab.com/fdroid/fdroiddata) | Reproducible-build recipes and package metadata for F-Droid distribution. |
+| [**G-Helper**](https://github.com/seerge/g-helper/pulls?q=is%3Apr+author%3ATUSHAR91316) | Automatic performance-profile switching and GPU sensor caching for ASUS laptops. |
 
 ## Selected Projects
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [**ShadowLink**](https://github.com/TUSHAR91316/ShadowLink) | Serverless decentralized VPN with multi-hop onion routing and a Kademlia DHT. | Go, P2P, DHT |
-| [**ClearTerms**](https://github.com/TUSHAR91316/ClearTerms) · [demo](https://clear-terms.vercel.app) | AI privacy-policy analyzer; multi-model agents flag risky and hidden clauses. | Python, FastAPI, Next.js, Pydantic AI |
-| [**Konvert**](https://github.com/TUSHAR91316/Konvert-Website) · [site](https://konvert-website.vercel.app) | Privacy-first file converter with on-device processing and VirusTotal scanning. | Flutter, FastAPI, Docker |
-| [**AI-Based NIDS**](https://github.com/TUSHAR91316/AI-BASED-NIDS) | Hybrid CNN, autoencoder and rule-based intrusion detection; 95%+ accuracy on UNSW-NB15. | Python, scikit-learn, Streamlit |
-| [**Fault-Tolerant Storage**](https://github.com/TUSHAR91316/Fault_tolrent_storage) | Distributed file storage with triple replication that keeps serving through node failures. | Python, Docker |
-| [**TCP/IP Chatroom**](https://github.com/TUSHAR91316/TCP-IP-CHATROOM) | Multi-threaded chat server with SSL/TLS encryption and synchronized broadcast. | Python, sockets, TLS |
+<p align="center">
+  <a href="https://github.com/TUSHAR91316/ShadowLink"><img src="assets/projects/shadowlink.svg" width="49%" alt="ShadowLink: serverless decentralized VPN with multi-hop onion routing and a Kademlia DHT. Go, P2P, DHT."/></a>
+  <a href="https://github.com/TUSHAR91316/ClearTerms"><img src="assets/projects/clearterms.svg" width="49%" alt="ClearTerms: AI privacy-policy analyzer where multi-model agents flag risky and hidden clauses. Python, FastAPI, Next.js, Pydantic AI."/></a>
+  <a href="https://github.com/TUSHAR91316/Konvert-Website"><img src="assets/projects/konvert.svg" width="49%" alt="Konvert: privacy-first file converter with on-device processing and VirusTotal scanning. Flutter, FastAPI, Docker."/></a>
+  <a href="https://github.com/TUSHAR91316/AI-BASED-NIDS"><img src="assets/projects/ai-nids.svg" width="49%" alt="AI-Based NIDS: hybrid CNN, autoencoder and rule-based intrusion detection with 95%+ accuracy on UNSW-NB15. Python, scikit-learn, Streamlit."/></a>
+  <a href="https://github.com/TUSHAR91316/Fault_tolrent_storage"><img src="assets/projects/fault-tolerant-storage.svg" width="49%" alt="Fault-Tolerant Storage: distributed file storage with triple replication that keeps serving through node failures. Python, Docker."/></a>
+  <a href="https://github.com/TUSHAR91316/TCP-IP-CHATROOM"><img src="assets/projects/tcp-chatroom.svg" width="49%" alt="TCP/IP Chatroom: multi-threaded chat server with SSL/TLS encryption and synchronized broadcast. Python, sockets, TLS."/></a>
+</p>
 
-## Recent Activity
-
-<!-- RECENT-WORK:START -->
-- [**Void-Player**](https://github.com/TUSHAR91316/Void-Player) — A modern, professional music player built with Kotlin Multiplatform and Compose Multiplatform for… <sub>· 2026-12-08</sub>
-- [**Konvert-Website**](https://github.com/TUSHAR91316/Konvert-Website) — Konvert is a privacy-focused mobile application designed to bridge the gap between offline security… <sub>· 2026-12-03</sub>
-- [**ShadowLink**](https://github.com/TUSHAR91316/ShadowLink) — ShadowLink is a secure, serverless Decentralized VPN (dVPN) built in Go. It uses multi-hop Onion… <sub>· 2026-11-28</sub>
-- [**R.I.D.E**](https://github.com/TUSHAR91316/R.I.D.E) <sub>· 2026-11-23</sub>
-- [**Fault_tolrent_storage**](https://github.com/TUSHAR91316/Fault_tolrent_storage) — Fault-Tolerant File Storage System is a distributed, Dockerized storage solution that ensures high… <sub>· 2026-11-22</sub>
-<!-- RECENT-WORK:END -->
-
-<sub>Updated automatically every 12 hours by a GitHub Action.</sub>
+<p align="center"><sub>Live demos: <a href="https://clear-terms.vercel.app">ClearTerms</a> · <a href="https://konvert-website.vercel.app">Konvert</a></sub></p>
 
 ## Tech Stack
 
@@ -86,18 +97,40 @@ Independently built and published on the Microsoft Store under my publisher name
 </div>
 <!-- TECH-STACK:END -->
 
-## GitHub Stats
+## 2026 Wrapped
 
 <p align="center">
-  <img src="github-metrics.svg" alt="GitHub metrics" width="850"/>
+  <img src="wrapped-2026.svg" alt="2026 Wrapped: contributions, streaks, monthly rhythm, languages and milestones for the year" width="100%"/>
 </p>
 
+## Recent Activity
+
+<!-- RECENT-WORK:START -->
+- [**Void-Player**](https://github.com/TUSHAR91316/Void-Player) — A modern, professional music player built with Kotlin Multiplatform and Compose Multiplatform for… <sub>· 2026-12-08</sub>
+- [**Konvert-Website**](https://github.com/TUSHAR91316/Konvert-Website) — Konvert is a privacy-focused mobile application designed to bridge the gap between offline security… <sub>· 2026-12-03</sub>
+- [**ShadowLink**](https://github.com/TUSHAR91316/ShadowLink) — ShadowLink is a secure, serverless Decentralized VPN (dVPN) built in Go. It uses multi-hop Onion… <sub>· 2026-11-28</sub>
+- [**R.I.D.E**](https://github.com/TUSHAR91316/R.I.D.E) <sub>· 2026-11-23</sub>
+- [**Fault_tolrent_storage**](https://github.com/TUSHAR91316/Fault_tolrent_storage) — Fault-Tolerant File Storage System is a distributed, Dockerized storage solution that ensures high… <sub>· 2026-11-22</sub>
+<!-- RECENT-WORK:END -->
+
+<sub>Updated automatically every 12 hours by a GitHub Action.</sub>
+
+## GitHub Stats
+
+<!-- github-metrics.svg is hidden until the METRICS_TOKEN secret is set; without it the card shows only this repo. -->
 <p align="center">
   <img height="160" src="https://streak-stats.demolab.com/?user=TUSHAR91316&theme=dark&background=0D1117&hide_border=true&ring=2EA043&fire=2EA043&currStreakLabel=E6EDF3" alt="GitHub contribution streak"/>
 </p>
 
----
+<br/>
 
 <p align="center">
-  <sub>Open to full-time engineering roles and contract work. <a href="https://tushar-choudhary.vercel.app/">Get in touch.</a></sub>
+  <img src="assets/footer.svg" width="100%" alt="Let's build something that ships. Open to full-time engineering roles and contract work."/>
+</p>
+
+<p align="center">
+  <a href="https://tushar-choudhary.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://tushar-choudhary.vercel.app/tushar.pdf"><img src="https://img.shields.io/badge/Resume-PDF-A371F7?style=for-the-badge&labelColor=0D1117&logo=readdotcv&logoColor=white" alt="Resume (PDF)"/></a>
+  <a href="https://www.linkedin.com/in/tushar337/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:tushar123913@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>

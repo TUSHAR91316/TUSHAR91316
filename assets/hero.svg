@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-label="Tushar Choudhary, Software Engineer, open to work. I build backend systems, native Windows and Android apps, on-device AI and secure peer-to-peer networks. 6 apps on the Microsoft Store; 1 published patent; 16 upstream PRs merged in 2026; 1,430 contributions in 2026."><title>Tushar Choudhary, Software Engineer, open to work. I build backend systems, native Windows and Android apps, on-device AI and secure peer-to-peer networks. 6 apps on the Microsoft Store; 1 published patent; 16 upstream PRs merged in 2026; 1,430 contributions in 2026.</title><style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+.fu{animation:fu 1s cubic-bezier(.16,1,.3,1) both}
+.fi{animation:fi .9s ease both}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2.2s cubic-bezier(0,0,.2,1) infinite}
+.orb{animation:drift 20s ease-in-out infinite alternate}
+.orb2{animation:drift2 24s ease-in-out infinite alternate}
+.float{animation:float 6s ease-in-out infinite}
+@keyframes fu{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+@keyframes ping{0%{transform:scale(1);opacity:.9}80%,100%{transform:scale(3);opacity:0}}
+@keyframes drift{to{transform:translate(90px,40px)}}
+@keyframes drift2{to{transform:translate(-110px,-30px)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;animation-iteration-count:1!important}}
+@keyframes roll{0%{opacity:0;transform:translateY(16px)}3%,22%{opacity:1;transform:none}25%,100%{opacity:0;transform:translateY(-16px)}}.r0{animation:roll 12s ease-in-out 0s infinite both}.r1{animation:roll 12s ease-in-out 3s infinite both}.r2{animation:roll 12s ease-in-out 6s infinite both}.r3{animation:roll 12s ease-in-out 9s infinite both}.name{animation:fu 1.2s cubic-bezier(.16,1,.3,1) .1s both}</style><defs>
+    <linearGradient id="nameG" x1="0" y1="0" x2="700" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="reflect">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#E6EDF3"/><stop offset=".75" stop-color="#39C5CF"/>
+      <stop offset="1" stop-color="#A371F7"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;-500 0;0 0" dur="12s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="roleG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3FB950"/><stop offset=".5" stop-color="#39C5CF"/><stop offset="1" stop-color="#A371F7"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3FB950" stop-opacity="0"/><stop offset=".5" stop-color="#39C5CF"/><stop offset="1" stop-color="#A371F7" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#ffffff" fill-opacity=".09"/></pattern>
+    <radialGradient id="fade" cx=".7" cy=".3" r=".8"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <mask id="m"><rect width="900" height="330" fill="url(#fade)"/></mask>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+    <clipPath id="frame"><rect width="900" height="330" rx="24"/></clipPath>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39C5CF" stop-opacity=".75"/><stop offset=".35" stop-color="#ffffff" stop-opacity=".08"/><stop offset=".7" stop-color="#ffffff" stop-opacity=".04"/><stop offset="1" stop-color="#39C5CF" stop-opacity=".45"/><animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="18s" repeatCount="indefinite"/></linearGradient>
+    </defs>
+    <g clip-path="url(#frame)">
+      <rect width="900" height="330" fill="#0D1117"/>
+      <g filter="url(#blur)" opacity=".55">
+        <circle class="orb" cx="700" cy="60" r="150" fill="#A371F7" fill-opacity=".55"/>
+        <circle class="orb2" cx="860" cy="260" r="130" fill="#39C5CF" fill-opacity=".4"/>
+        <circle class="orb2" cx="120" cy="320" r="140" fill="#3FB950" fill-opacity=".28"/>
+      </g>
+      <rect width="900" height="330" fill="url(#dots)" mask="url(#m)"/>
+    </g>
+    <rect x=".7" y=".7" width="898.6" height="328.6" rx="24" fill="none" stroke="url(#edge)" stroke-width="1.4"/>
+
+    <g class="fu">
+      <rect x="40" y="38" width="176" height="28" rx="14" fill="#ffffff" fill-opacity=".05" stroke="#30363D"/>
+      <text x="128" y="56.5" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="#C9D1D9" text-anchor="middle">SOFTWARE ENGINEER</text>
+    </g>
+    <g class="fu" style="animation-delay:.25s">
+      <rect x="692" y="38" width="168" height="28" rx="14" fill="#3FB950" fill-opacity=".1" stroke="#3FB950" stroke-opacity=".45"/>
+      <circle cx="710" cy="52" r="4" fill="#3FB950"/><circle class="ping" cx="710" cy="52" r="4" fill="none" stroke="#3FB950" stroke-width="2"/>
+      <text x="722" y="56.5" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#3FB950">OPEN TO WORK</text>
+    </g>
+
+    <text class="name" x="38" y="140" font-size="64" font-weight="850" letter-spacing="-1.5" fill="url(#nameG)">Tushar Choudhary</text>
+    <g class="fi" style="animation-delay:.5s">
+      <text x="40" y="196" font-size="26" font-weight="400" fill="#C9D1D9">I build</text>
+      <text class="r0" x="134" y="196" font-size="26" font-weight="700" fill="url(#roleG)">backend systems that scale.</text><text class="r1" x="134" y="196" font-size="26" font-weight="700" fill="url(#roleG)">native Windows &amp; Android apps.</text><text class="r2" x="134" y="196" font-size="26" font-weight="700" fill="url(#roleG)">private, on-device AI.</text><text class="r3" x="134" y="196" font-size="26" font-weight="700" fill="url(#roleG)">secure peer-to-peer networks.</text>
+    </g>
+    <path class="fi" style="animation-delay:.8s" d="M40,228 H860" stroke="url(#line)" stroke-width="1"/>
+    <g class="fu" style="animation-delay:0.90s"><text x="48" y="276" font-size="28" font-weight="800" fill="url(#roleG)">6</text><text x="48" y="296" font-size="12.5" fill="#8B949E">apps on the Microsoft Store</text></g><g class="fu" style="animation-delay:1.02s"><path d="M245,252 V296" stroke="#30363D"/><text x="267" y="276" font-size="28" font-weight="800" fill="url(#roleG)">1</text><text x="267" y="296" font-size="12.5" fill="#8B949E">published patent</text></g><g class="fu" style="animation-delay:1.14s"><path d="M450,252 V296" stroke="#30363D"/><text x="472" y="276" font-size="28" font-weight="800" fill="url(#roleG)">16</text><text x="472" y="296" font-size="12.5" fill="#8B949E">upstream PRs merged in 2026</text></g><g class="fu" style="animation-delay:1.26s"><path d="M655,252 V296" stroke="#30363D"/><text x="677" y="276" font-size="28" font-weight="800" fill="url(#roleG)">1,430</text><text x="677" y="296" font-size="12.5" fill="#8B949E">contributions in 2026</text></g>
+    </svg>
