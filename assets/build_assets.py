@@ -297,6 +297,18 @@ def hero() -> str:
     return svg(W, H, alt, body, css=css, defs=defs)
 
 
+def header(ink: str, line: str, accent: str) -> str:
+    """Quiet, static README header on a transparent ground; one variant per GitHub theme."""
+    W, H, cx, cy = 900, 150, 800, 75
+    rings = "".join(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{line}" stroke-width="1.5"/>'
+                    for r in (24, 46, 68))
+    nodes = "".join(f'<circle cx="{n(cx + r * math.cos(math.radians(a)))}" cy="{n(cy + r * math.sin(math.radians(a)))}" '
+                    f'r="5" fill="{ink}"/>' for r, a in ((24, 150), (46, 35), (68, 250)))
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{esc(HERO_NAME)}">'
+            f'<text x="0" y="96" font-family="{FONT}" font-size="68" font-weight="600" letter-spacing="-2" '
+            f'fill="{ink}">{esc(HERO_NAME)}</text>{rings}{nodes}<circle cx="{cx}" cy="{cy}" r="7" fill="{accent}"/></svg>\n')
+
+
 def divider() -> str:
     W, H = 900, 12
     defs = f"""<linearGradient id="g" x1="0" y1="0" x2="{W}" y2="0" gradientUnits="userSpaceOnUse">
@@ -344,6 +356,8 @@ def write(rel: str, content: str) -> None:
 
 
 def main() -> None:
+    write("header-light.svg", header("#1F2328", "#D1D9E0", "#1A7F37"))
+    write("header-dark.svg", header("#F0F6FC", "#3D444D", GREEN))
     write("hero.svg", hero())
     write("divider.svg", divider())
     write("footer.svg", footer())
